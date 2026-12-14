@@ -27,7 +27,7 @@ Each photo has one grayscale label image. Every pixel stores a class number (Tab
 
 1. Reads each photo and converts it to RGB.
 2. Boosts contrast on the green channel with CLAHE (can be switched off).
-3. Loads the photo in one of three modes (see below).
+3. Loads the photo in one of three modes.
 4. Normalizes the pixel values with the ImageNet mean and standard deviation.
 5. Turns the label image into four masks (`OD`, `FOVEA`, `HE`, `CWS`), the center and radius of the optic disc and fovea, and a yes/no flag for whether the photo has any cotton-wool spot (`has_cws`). The original labels are not modified.
 6. For training only, applies a random rotation (up to 30 degrees), zoom and brightness change to the photo and its label together. Images are never flipped.
